@@ -1,9 +1,9 @@
-* easyJsonApi story/description
-* The first configuration
-* How can use the easyJsonApi
+# easyJsonApi story/description
+# The first configuration
+# How can use the easyJsonApi
 
 
-# easyJsonApi
+# easyJsonApi story/description
 
 ### Description
 Do you not know what request and response should use? Maybe JsonApi turns your life more simple. Use the easyJsonApi and forget the problem. 

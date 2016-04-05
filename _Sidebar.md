@@ -5,7 +5,7 @@
 **Getting Started**
 
 * [[Configuration]]
-* [[How can use]]
+* [[How can use easyJsonApi]]
 
 **Troubleshooting**
 

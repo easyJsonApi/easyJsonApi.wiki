@@ -1,3 +1,8 @@
+* easyJsonApi story/description
+* The first configuration
+* How can use the easyJsonApi
+
+
 # easyJsonApi
 
 ### Description

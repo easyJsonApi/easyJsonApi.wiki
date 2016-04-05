@@ -4,9 +4,15 @@ The json api was created for you don't need to create the main objects related t
 Please remenber that project is open source and 'calls' for your help, the easyJsonApi team has the open mind to accept new ideas and implementations. The steps below helps you to start use the easyJsonApi.
 
 ### Annotations
-You know the json api follow rules and specification and EasyJsonApi allows you to choose the correct object you want use inside the json structure.
-In the specification you have the possability change the attributes inside the follow objects inside the json:
+You know the json api follow rules and specification and EasyJsonApi allows you to choose the correct object you want to use inside the json structure.
+In the specification you have the possability change some objects inside the json, for this, please use the table to identify the annotation you need to use inside your classes:
 * attributes
 * relationships
 * meta
+
+| ObjectJson        | Annotations Java   |
+| ----------------- |:------------------:|
+| attributes        | Attributes         |
+| relationships     | Relationships      |
+| meta              | Meta               |
 

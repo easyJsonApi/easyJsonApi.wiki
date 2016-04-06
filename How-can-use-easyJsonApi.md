@@ -5,11 +5,12 @@ Please remenber that project is open source and 'calls' for your help, the easyJ
 
 ### Annotations
 You know the json api follow rules and specification and EasyJsonApi allows you to choose the correct object you want to use inside the json structure.
-In the specification you have the possability change some objects inside the json, for this, please use the table to identify the annotation you need to use inside your classes:
+In the specification you have the possability change some objects inside the json, for this, please use the table to identify the annotation you need to inject inside your classes:
 
 | ObjectJson        | Annotations Java    |
 |-------------------|---------------------|
 | attributes        | @Attributes         |
 | relationships     | @Relationships      |
 | meta              | @Meta               |
-
+PS: If you don't define any annotation the EasyJsonApi use the default configution and configure the object to: ```java
+ Map<String,String>

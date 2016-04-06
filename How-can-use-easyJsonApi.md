@@ -8,7 +8,7 @@ You know the json api follow rules and specification and EasyJsonApi allows you 
 In the specification you have the possability change some objects inside the json, for this, please use the table to identify the annotation you need to use inside your classes:
 
 | ObjectJson        | Annotations Java    |
-|-------------------|---.-----------------|
+|-------------------|---------------------|
 | attributes        | @Attributes         |
 | relationships     | @Relationships      |
 | meta              | @Meta               |

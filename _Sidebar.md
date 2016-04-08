@@ -1,6 +1,7 @@
 **Intro**
 * [[Why easyJsonApi?]]
 * [[JsonApi Specification]]
+* [[Contacts & Team]]
 
 **Getting Started**
 
@@ -12,3 +13,4 @@
 **Advanced use of Guard**
 
 **Development**
+

@@ -1,4 +1,4 @@
-First of all, you need to add the maven dependency inside your pom.xml. If you don't already work with maven please read about this build manager for java projects on this link: [Maven](https://maven.apache.org/). But don't worry if you don't have got maven with your project you always have the capacity to import jar inside for your project.  
+First of all, you need to add the maven dependency inside your pom.xml. If you don't already work with maven please read about this build manager for java projects on this link: [Maven](https://maven.apache.org/). But don't worry if you don't have got maven in your project, you always have the capacity to import jar inside for your project.  
 
 This documentation only cover the maven configuration because today almost all projects have maven configured. For maven it's easy to put the easyJsonApi dependency, you only need add the follow lines inside your pom.xml file.
 

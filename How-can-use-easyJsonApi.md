@@ -14,7 +14,7 @@ In the specification you have the possibility change some objects inside the jso
 | meta              | @Meta               |
 PS: If you don't define any annotation the EasyJsonApi use the default configution and configure the object to: 
 ```java
-Map<String,String> defaultValue = new HashMap<String, String>();
+   Map<String,String> defaultValue = new HashMap<String, String>();
 ```
 
 ### EasyJsonApiConfig

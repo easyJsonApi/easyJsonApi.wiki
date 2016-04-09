@@ -54,4 +54,14 @@ easyJsonApiInstance.setConfig(easyJsonApiConfig);
 #### Convert methods available in EasyJsonApi
 
 It is clearly to convert one json than use json api format into json api object and vice-versa. You have two easy methods help you to do the work. Those methods is:
-+
+
+```java
+public JsonApi convertStringToJsonApi(String jsonMapping) throws EasyJsonApiException;
+
+public JsonApi convertStringToJsonApi(String jsonMapping, Class<?>... classes) throws EasyJsonApiException;
+
+public String convertJsonApiToString(JsonApi jsonApi);
+
+public String convertJsonApiToString(JsonApi jsonApi, Class<?>... classes);
+```
+When you use the methods without Class<?>... parameter the EasyJsonApi use the default configuration and try to use Map<String, String> object to mapping the resources objects. Otherwise you need to say what classes he should use.

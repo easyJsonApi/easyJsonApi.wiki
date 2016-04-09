@@ -35,3 +35,18 @@ easyJsonApiConfig.setPackagesToSearch("org.easyJsonApi.entities.test");
 ```
 
 ### EasyJsonApi - Rock and Roll
+Don't you want to help improve the easyJsonApi? If your answer is "NO", you only need know four or five thinks to allows construct your requests and responses inside your api.
+First, the EasyJsonApi is a singleton you can use inside all of your application but you need to send the EasyJsonApiConfig after use the instance created by singleton.
+
+How your send the configuration to the EasyJsonApi object, it's simple:
+
+```java
+//Define configuration
+EasyJsonApiConfig easyJsonApiConfig = new EasyJsonApiConfig();
+easyJsonApiConfig.setPackagesToSearch("org.easyJsonApi.entities.test");
+
+
+//Send the configuration
+EasyJsonApi easyJsonApiInstance = EasyJsonApi.getInstance();
+easyJsonApiInstance.setConfig(easyJsonApiConfig);
+``` 

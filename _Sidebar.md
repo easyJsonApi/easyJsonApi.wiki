@@ -3,6 +3,7 @@
 * [[Why easyJsonApi?]]
 * [[JsonApi Specification]]
 * [[Contacts & Team]]
+* [[Acknowledgment]]
 
 **Getting Started**
 
@@ -10,8 +11,6 @@
 * [[How can use easyJsonApi]]
 
 **Troubleshooting**
-
-**Advanced use of Guard**
 
 **Development**
 

@@ -27,3 +27,4 @@ EasyJsonApiConfig easyJsonApiConfig = new EasyJsonApiConfig();
 easyJsonApiConfig.setPackagesToSearch("org.easyJsonApi.entities.test");
 ```
 
+### EasyJsonApi - Rock and Roll

@@ -4,7 +4,6 @@
 * [EasyJsonApiConfig](https://github.com/easyJsonApi/easyJsonApi/wiki/How-can-use-easyJsonApi#easyjsonapiconfig)
 * [EasyJsonApi Rock and Roll](https://github.com/easyJsonApi/easyJsonApi/wiki/How-can-use-easyJsonApi#easyjsonapi---rock-and-roll)
 
-
 ### Instruction
 The json api was created for you don't need to create the main objects related to the json api specifications, it knows how to mapping all structure by using java reflection, although you need to use the annotations to define the resource objects described into the [jsonapi](http://jsonapi.org/format/#document-resource-objects) specification. You need to only annotate your classes and use the EasyJsonApi class to automaticaly create the json api object...you don't believe? The EasyJsonApi works hard for you, stop mapping the structure and go doing other thinks ;) 
 
@@ -51,3 +50,5 @@ EasyJsonApi easyJsonApiInstance = EasyJsonApi.getInstance();
 easyJsonApiInstance.setConfig(easyJsonApiConfig);
 ``` 
 > It's possible you change the configuration calling again the setConfig(EasyJsonApiConfig config) method, when the EasyJsonApi object needs the configuration it will use the last configuration sent. Don't forget if you don't configure any configuration it will use the default configuration mentioned in [annotations](https://github.com/easyJsonApi/easyJsonApi/wiki/How-can-use-easyJsonApi#annotations) section.
+
+####

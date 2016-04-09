@@ -51,4 +51,4 @@ easyJsonApiInstance.setConfig(easyJsonApiConfig);
 ``` 
 > It's possible you change the configuration calling again the setConfig(EasyJsonApiConfig config) method, when the EasyJsonApi object needs the configuration it will use the last configuration sent. Don't forget if you don't configure any configuration it will use the default configuration mentioned in [annotations](https://github.com/easyJsonApi/easyJsonApi/wiki/How-can-use-easyJsonApi#annotations) section.
 
-####
+#### Convert methods available EasyJsonApi

@@ -1,4 +1,5 @@
 **Intro**
+* [[Home]]
 * [[Why easyJsonApi?]]
 * [[JsonApi Specification]]
 * [[Contacts & Team]]

@@ -14,16 +14,16 @@ In the specification you have the possibility change some objects inside the jso
 | meta              | @Meta               |
 PS: If you don't define any annotation the EasyJsonApi use the default configution and configure the object to: 
 ```java
-   Map<String,String> defaultValue = new HashMap<String, String>();
+Map<String,String> defaultValue = new HashMap<String, String>();
 ```
 
 ### EasyJsonApiConfig
 If you already defined your classes annotation, next you need to say to easyJsonApi where you put your resources objects (objects annotated) because java need to save those classes, using reflection, for to late convert the json to the json api object and vice-versa.
 
 ```java
-   EasyJsonApiConfig easyJsonApiConfig = new EasyJsonApiConfig("org.easyJsonApi.entities.test");
-   //or
-   EasyJsonApiConfig easyJsonApiConfig = new EasyJsonApiConfig();
-   easyJsonApiConfig.setPackagesToSearch("org.easyJsonApi.entities.test");
+EasyJsonApiConfig easyJsonApiConfig = new EasyJsonApiConfig("org.easyJsonApi.entities.test");
+//or
+EasyJsonApiConfig easyJsonApiConfig = new EasyJsonApiConfig();
+easyJsonApiConfig.setPackagesToSearch("org.easyJsonApi.entities.test");
 ```
 

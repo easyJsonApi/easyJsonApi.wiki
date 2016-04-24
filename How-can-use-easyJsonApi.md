@@ -10,21 +10,21 @@ The json api was created for you don't need to create the main objects related t
 Please remenber that project is open source and 'calls' for your help, the easyJsonApi team have the open mind to accept new ideas and implementations. The next steps below help you to start use the easyJsonApi.
 
 ### Annotations
-You know the json api follow rules and guidelines and EasyJsonApi allows you to choose the correct object you want to use inside the json structure.
-In the specification you have the possibility change some objects inside the json, to understand this, please use the table to identify the annotation you need to inject inside your classes:
+As you know the json api follows rules and guidelines and EasyJsonApi allows you choose the correct object that you want to use inside the json structure.
+In the specification you have the possibility of change some objects inside the json, in order to understand, please use the table to identify witch annotation you need to inject inside your classes:
 
 | ObjectJson        | Annotations Java    |
 |-------------------|---------------------|
 | attributes        | @Attributes         |
 | relationships     | @Relationships      |
 | meta              | @Meta               |
-PS: If you don't define any annotation the EasyJsonApi use the default configution and configure the object to: 
+PS: If you don't define any annotation the EasyJsonApi use the default configuration with is: 
 ```java
 Map<String,String> defaultValue = new HashMap<String, String>();
 ```
 
 ### EasyJsonApiConfig
-If you already defined your classes annotation, next you need to say to easyJsonApi where you put your resources objects (objects annotated) because java need to save those classes, using reflection, for to late convert the json to the json api object and vice-versa.
+If you have already defined your classes annotation, then you need to say for EasyJsonApi where have to put your resources objects (objects annotated) because Java needs to save those classes, using reflection, for converting the json to the json api object and vice-versa, lately.
 
 ```java
 EasyJsonApiConfig easyJsonApiConfig = new EasyJsonApiConfig("org.easyJsonApi.entities.test");

@@ -13,11 +13,12 @@ Please remenber that project is open source and 'calls' for your help, the easyJ
 As you know the json api follows rules and guidelines and EasyJsonApi allows you choose the correct object that you want to use inside the json structure.
 In the specification you have the possibility of change some objects inside the json, in order to understand, please use the table to identify witch annotation you need to inject inside your classes:
 
-| ObjectJson        | Annotations Java    |
-|-------------------|---------------------|
-| attributes        | @Attributes         |
-| relationships     | @Relationships      |
-| meta              | @Meta               |
+| ObjectJson        | Annotations Java    | Objects EasyJsonApi |
+|-------------------|---------------------|---------------------|
+| attributes        | @Attributes         | Data                |
+| relationships     | @Relationships      | Data                |
+| meta              | @Meta               | Errors              |
+| links             | @Links              | Errors & Data       |
 PS: If you don't define any annotation the EasyJsonApi use the default configuration with is: 
 ```java
 Map<String,String> defaultValue = new HashMap<String, String>();

@@ -9,4 +9,4 @@ This documentation only cover the maven configuration because today almost all p
     <version>changeForEasyJsonApiVersion*</version>
 </dependency>
 ```
-* Change for version you want, please go maven repository and choose the version
+'* Change for version you want, please go maven repository and choose the version

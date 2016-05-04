@@ -6,6 +6,6 @@ This documentation only cover the maven configuration because today almost all p
 <dependency>
     <groupId>org.easyJsonApi</groupId>
     <artifactId>easyJsonApi</artifactId>
-    <version>???</version>
+    <version>changeForEasyJsonApiVersion</version>
 </dependency>
 ```

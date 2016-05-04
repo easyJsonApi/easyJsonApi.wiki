@@ -6,6 +6,7 @@ This documentation only cover the maven configuration because today almost all p
 <dependency>
     <groupId>org.easyJsonApi</groupId>
     <artifactId>easyJsonApi</artifactId>
-    <version>changeForEasyJsonApiVersion</version>
+    <version>changeForEasyJsonApiVersion*</version>
 </dependency>
 ```
+* Change for version you want, please go maven repository and choose the version

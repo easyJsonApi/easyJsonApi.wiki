@@ -2,7 +2,7 @@ For more detail please follow this link: [jsonapi](http://jsonapi.org/format/)
 
 Example jsonapi:
 
-``javascript
+`
 {
   "links": {
     "self": "http://example.com/articles",
@@ -79,3 +79,4 @@ Example jsonapi:
     }
   }]
 }
+`

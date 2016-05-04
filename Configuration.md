@@ -4,8 +4,8 @@ This documentation only cover the maven configuration because today almost all p
 
 ```xml
 <dependency>
-    <groupId>com.google.code.gson</groupId>
-    <artifactId>gson</artifactId>
-    <version>${gson.version}</version>
+    <groupId>org.easyJsonApi</groupId>
+    <artifactId>easyJsonApi</artifactId>
+    <version>???</version>
 </dependency>
 ```

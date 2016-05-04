@@ -2,7 +2,8 @@ For more detail please follow this link: [jsonapi](http://jsonapi.org/format/)
 
 Example jsonapi:
 
-`{
+``
+{
   "links": {
     "self": "http://example.com/articles",
     "next": "http://example.com/articles?page[offset]=2",
@@ -78,4 +79,3 @@ Example jsonapi:
     }
   }]
 }
-`

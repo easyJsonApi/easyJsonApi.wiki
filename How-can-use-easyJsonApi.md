@@ -24,7 +24,7 @@ Map<String,String> defaultValue = new HashMap<String, String>();
 ```
 
 ### EasyJsonApiConfig
-If you have already defined your classes annotation, then you need to say for EasyJsonApi where have to put your resources objects (objects annotated) because Java needs to save those classes, using reflection, for converting the json to the json api object and vice-versa, lately.
+If you have already defined your classes annotation, then you must say to EasyJsonApi where you had put your resources objects (objects with annotations) because Java needs to save those classes, using reflection, for converting the json to the json api object and vice-versa, lately.
 
 ```java
 EasyJsonApiConfig easyJsonApiConfig = new EasyJsonApiConfig("org.easyJsonApi.entities.test");

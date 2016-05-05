@@ -52,7 +52,7 @@ easyJsonApiInstance.setConfig(easyJsonApiConfig);
 ``` 
 > It's possible for you to change the configuration calling again the setConfig(EasyJsonApiConfig config) method, when the EasyJsonApi object needs the configuration it will use the last one send. Don't forget if you don't configure any configuration it will use the default configuration mentioned in [annotations](https://github.com/easyJsonApi/easyJsonApi/wiki/How-can-use-easyJsonApi#annotations) section.
 
-#### Convert methods available in EasyJsonApi
+#### Convert using methods available in EasyJsonApi
 
 The convertion of a json with json api format into a json api object and vice-versa is made clearly. You have two easy method for helps you to do the work. Those methods are:
 

@@ -65,4 +65,4 @@ public String convertJsonApiToString(JsonApi jsonApi);
 
 public String convertJsonApiToString(JsonApi jsonApi, Class<?>... classes);
 ```
-When you use the methods without Class<?>... parameter the EasyJsonApi use the default configuration and try to use Map<String, String> object to mapping the resources objects. Otherwise you need to say witch classes he should use.
+When you use the methods without Class<?>... parameter the EasyJsonApi use the default configuration and try to use Map<String, String> object to mapping the resources objects. Otherwise you need to say which classes he should use, this classes must be with annotation.

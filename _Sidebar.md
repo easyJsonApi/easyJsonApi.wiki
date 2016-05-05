@@ -9,6 +9,7 @@
 
 * [[Configuration]]
 * [[How can use easyJsonApi]]
+* [[Example]]
 
 **Troubleshooting**
 

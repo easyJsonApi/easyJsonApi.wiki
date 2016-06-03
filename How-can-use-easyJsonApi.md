@@ -18,7 +18,7 @@ In the specification you have the possibility of change some objects inside the 
 | attributes        | @Attributes         | Data                 |
 | meta              | @Meta               | RelatedLink & Data   |
 | meta              | @MetaRelationship   | Relationship         |
-PS: If you don't define any annotation the EasyJsonApi use the default configuration with is: 
+PS: If you don't define any annotation the EasyJsonApi use the default configuration with: 
 ```java
 Map<String,String> defaultValue = new HashMap<String, String>();
 ```
